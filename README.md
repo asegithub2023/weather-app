@@ -1,46 +1,96 @@
-# Getting Started with Create React App
+# React + TypeScript Weather App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A beginner-friendly **Weather application** built with **React.js and TypeScript**.  
+This project demonstrates core React concepts, state management with hooks, API fetching, and error handling.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features
 
-### `npm start`
+* 🌤️ Fetch current weather by city name
+* 🌡️ Display temperature in Celsius
+* 📝 Show weather description (e.g., "clear sky")
+* 🌐 Show weather icon from OpenWeatherMap
+* ⚠️ Display error message if city is not found
+* ⌨️ Fetch weather by pressing Enter or clicking "Get Weather"
+* 📦 Clean component-based architecture
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+---
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## 🛠️ Tech Stack
 
-### `npm test`
+* **React.js** (Create React App)
+* **TypeScript**
+* **CSS** (plain CSS for styling)
+* **Fetch API** for HTTP requests
+* **Git & GitHub** for version control
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 📂 Project Structure
+src/
+├─ components/
+│ ├─ WeatherForm.tsx
+│ └─ WeatherDisplay.tsx
+├─ App.tsx
+├─ index.tsx
+└─ App.css
+.env (not committed)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## ▶️ Getting Started
 
-### `npm run eject`
+### 1️⃣ Clone the repository
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+```bash
+git clone https://github.com/asegithub2023/weather-app.git
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+2️⃣ Navigate to the project folder
+cd weather-app
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+3️⃣ Install dependencies
+npm install
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+4️⃣ Create .env file with your OpenWeatherMap API key
 
-## Learn More
+Create a .env file in the project root:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+REACT_APP_WEATHER_API_KEY=YOUR_API_KEY_HERE
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+
+Replace YOUR_API_KEY_HERE with your API key from OpenWeatherMap
+.
+
+5️⃣ Run the development server
+npm start
+
+
+Open your browser:
+
+http://localhost:3000
+
+🎯 Learning Goals
+
+This project was created to:
+
+Practice React with TypeScript
+
+Learn API fetching using fetch
+
+Handle errors and invalid input
+
+Understand component communication via props
+
+Build a real portfolio project for freelancing platforms like Upwork
+
+👤 Author
+
+Asefa Negash
+GitHub: https://github.com/asegithub2023
+
+📄 License
+
+This project is open-source and free to use for learning and portfolio purposes.
+
